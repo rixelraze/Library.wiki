@@ -1,1 +1,8 @@
 [Техническое задание.docx](https://github.com/rixelraze/Library/files/10056464/_._.docx)
+[О приложении.docx](https://github.com/rixelraze/Library/files/10056482/default.docx)
+[Функциональные и нефункциональные требования.docx](https://github.com/rixelraze/Library/files/10056602/default.docx)
+[Окна приложения.docx](https://github.com/rixelraze/Library/files/10056676/default.docx)
+[Проектирование интерфейса.docx](https://github.com/rixelraze/Library/files/10056716/default.docx)
+[Средства разработки.docx](https://github.com/rixelraze/Library/files/10056778/default.docx)
+[Тестирование приложения.docx](https://github.com/rixelraze/Library/files/10056959/default.docx)
+[Результат тестирования приложения.docx](https://github.com/rixelraze/Library/files/10056967/default.docx)
